@@ -1,7 +1,7 @@
 {
   "repository": "eqwitty-evaluate-capital-needs",
-  "website_sha256": "7efe52c64c0e8db6fe30255589b3d083764775f348492d55ba468c2a0a8d6fdd",
-  "master_sha256": "cec1c099bf93512ee8f10d69661bb38c4c3ee39417a7e5dac3e97523e54d2c5e",
+  "website_sha256": "c69625e021edabb6b93c2d74f51beaafb7129c16d077e50f9f1022b101030e7c",
+  "master_sha256": "7d0e3d895f79b392677b83f094ce283c56611e6efb134b777e73aa8729dbc472",
   "required": [
     "AGENTS.md",
     "README.md",
@@ -16,10 +16,10 @@
   "files_sha256": {
     "AGENTS.md": "d146012e760021d952e0d5021fe970b9b03d33301f8d1633bc55b68e8909906b",
     "README.md": "51da6aa061942f818695ca1a9f68f3273fa270d996e2345fc636813a81d88ee7",
-    "prompts/website.md": "7efe52c64c0e8db6fe30255589b3d083764775f348492d55ba468c2a0a8d6fdd",
-    "prompts/master.md": "cec1c099bf93512ee8f10d69661bb38c4c3ee39417a7e5dac3e97523e54d2c5e",
-    "methodology.md": "e79c9a72412d61561fa968348373e02addcd01acd48ffddc3a71a00182fa8174",
-    "templates/decision-record.md": "f8ea01ca3b18012d7c21250a76bacdd78b7423f0fe382f4de955c0971e08ca29",
+    "prompts/website.md": "c69625e021edabb6b93c2d74f51beaafb7129c16d077e50f9f1022b101030e7c",
+    "prompts/master.md": "7d0e3d895f79b392677b83f094ce283c56611e6efb134b777e73aa8729dbc472",
+    "methodology.md": "62d7ea95dd86316b144ebe3003e5c854477572c9bb4bbe797edcc317960e3099",
+    "templates/decision-record.md": "716f1682dec662f3d2aa1c6b8eeae20680712d8efbff189c3c73e289b97bf39e",
     "RELEASE.md": "f7eb49680e30876ce5f84ff995ad82e34d2d75a4f43110e1619524adae662919",
     "templates/cash-ledger.md": "b2f30cffc98e24538852e24d987a887212295d0d742342b632c011ece9135fd1",
     "templates/forecast-review.md": "154455287e4269e381cecba90aef71644b0054dbc563e3d97ae09644cfef6148"
