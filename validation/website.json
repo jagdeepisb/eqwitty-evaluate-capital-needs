@@ -1,6 +1,6 @@
 {
   "repository": "eqwitty-evaluate-capital-needs",
-  "website_sha256": "d3904bc294625fc887675859e5368e25c60e56060ec27758c77a73ebad8a5dc5",
+  "website_sha256": "c4b2919e920496a16904136c17057d233ec0000bab3b605541ebd935dd6e63ae",
   "master_sha256": "5eeb0e771117ce380e80c118e5344309ef1b35a1083c35358e864def5e4d6a5b",
   "required": [
     "AGENTS.md",
@@ -16,7 +16,7 @@
   "files_sha256": {
     "AGENTS.md": "d146012e760021d952e0d5021fe970b9b03d33301f8d1633bc55b68e8909906b",
     "README.md": "c86e8c0746313749ed814d58543a126b9c16af169c7d5889aad5460d7164927a",
-    "prompts/website.md": "d3904bc294625fc887675859e5368e25c60e56060ec27758c77a73ebad8a5dc5",
+    "prompts/website.md": "c4b2919e920496a16904136c17057d233ec0000bab3b605541ebd935dd6e63ae",
     "prompts/master.md": "5eeb0e771117ce380e80c118e5344309ef1b35a1083c35358e864def5e4d6a5b",
     "methodology.md": "de9fd0c72f36e9c24275379f25608bc684fc6482c856d31a6981b3d9341cc605",
     "templates/decision-record.md": "dde08310250ee4af2ca1b6115bf59ccc89b7e6d8152175e940e152956378faa8",
