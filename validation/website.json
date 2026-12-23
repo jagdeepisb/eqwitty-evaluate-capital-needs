@@ -1,0 +1,27 @@
+{
+  "repository": "eqwitty-evaluate-capital-needs",
+  "website_sha256": "d3904bc294625fc887675859e5368e25c60e56060ec27758c77a73ebad8a5dc5",
+  "master_sha256": "5eeb0e771117ce380e80c118e5344309ef1b35a1083c35358e864def5e4d6a5b",
+  "required": [
+    "AGENTS.md",
+    "README.md",
+    "prompts/website.md",
+    "prompts/master.md",
+    "methodology.md",
+    "templates/decision-record.md",
+    "RELEASE.md",
+    "templates/cash-ledger.md",
+    "templates/forecast-review.md"
+  ],
+  "files_sha256": {
+    "AGENTS.md": "d146012e760021d952e0d5021fe970b9b03d33301f8d1633bc55b68e8909906b",
+    "README.md": "46f4c163f2494d7293c19796ae204eb6a3f6a342bbe06afa59ef08a1af7564ba",
+    "prompts/website.md": "d3904bc294625fc887675859e5368e25c60e56060ec27758c77a73ebad8a5dc5",
+    "prompts/master.md": "5eeb0e771117ce380e80c118e5344309ef1b35a1083c35358e864def5e4d6a5b",
+    "methodology.md": "de9fd0c72f36e9c24275379f25608bc684fc6482c856d31a6981b3d9341cc605",
+    "templates/decision-record.md": "dde08310250ee4af2ca1b6115bf59ccc89b7e6d8152175e940e152956378faa8",
+    "RELEASE.md": "4ba825c01253d3455df137f48dcf292157180c5497f134f54200c5c2638e9f78",
+    "templates/cash-ledger.md": "b2f30cffc98e24538852e24d987a887212295d0d742342b632c011ece9135fd1",
+    "templates/forecast-review.md": "154455287e4269e381cecba90aef71644b0054dbc563e3d97ae09644cfef6148"
+  }
+}

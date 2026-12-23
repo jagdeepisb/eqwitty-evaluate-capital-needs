@@ -1,0 +1,60 @@
+{
+  "currency": "USD",
+  "units_per_major": 1,
+  "start": "2032-09-01",
+  "end": "2032-09-30",
+  "opening": 950,
+  "floor": 350,
+  "complete": {
+    "unfunded": true,
+    "committed": true,
+    "illustrative": true
+  },
+  "events": [
+    {
+      "id": "draw",
+      "date": "2032-09-04",
+      "order": 1,
+      "scope": "committed",
+      "kind": "draw",
+      "amount": 700,
+      "source": "E-draw"
+    },
+    {
+      "id": "fee",
+      "date": "2032-09-04",
+      "order": 2,
+      "scope": "committed",
+      "kind": "fee",
+      "amount": 25,
+      "source": "E-fee"
+    },
+    {
+      "id": "press",
+      "date": "2032-09-05",
+      "order": 1,
+      "scope": "operating",
+      "kind": "payment",
+      "amount": 1600,
+      "source": "E-press"
+    },
+    {
+      "id": "buyer",
+      "date": "2032-09-18",
+      "order": 1,
+      "scope": "operating",
+      "kind": "receipt",
+      "amount": 1100,
+      "source": "E-buyer"
+    },
+    {
+      "id": "repay",
+      "date": "2032-09-28",
+      "order": 1,
+      "scope": "committed",
+      "kind": "service",
+      "amount": 735,
+      "source": "E-repay"
+    }
+  ]
+}

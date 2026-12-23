@@ -1,0 +1,51 @@
+{
+  "currency": "USD",
+  "units_per_major": 1,
+  "start": "2031-04-01",
+  "end": "2031-04-30",
+  "opening": 28,
+  "floor": 10,
+  "complete": {
+    "unfunded": true,
+    "committed": true,
+    "illustrative": true
+  },
+  "events": [
+    {
+      "id": "first",
+      "date": "2031-04-05",
+      "order": 1,
+      "scope": "committed",
+      "kind": "draw",
+      "amount": 20,
+      "source": "E-first"
+    },
+    {
+      "id": "jig",
+      "date": "2031-04-06",
+      "order": 1,
+      "scope": "operating",
+      "kind": "payment",
+      "amount": 30,
+      "source": "E-jig"
+    },
+    {
+      "id": "second",
+      "date": "2031-04-21",
+      "order": 1,
+      "scope": "committed",
+      "kind": "draw",
+      "amount": 30,
+      "source": "E-second"
+    },
+    {
+      "id": "test",
+      "date": "2031-04-22",
+      "order": 1,
+      "scope": "operating",
+      "kind": "payment",
+      "amount": 30,
+      "source": "E-test"
+    }
+  ]
+}
