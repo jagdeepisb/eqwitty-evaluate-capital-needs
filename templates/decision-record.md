@@ -63,3 +63,13 @@ Change a receipt date without moving its row, then sort and compare peak support
 | | | | | | | | |
 
 Record the weakest printed size, actual fonts, unresolved exceptions and release status. Keep this sheet private.
+
+## Decision check
+
+Begin before the first pre-launch payment. Give each individual clearing event its own row, unique key, date and within-day sequence. Require two numeric nonnegative amount cells with exactly one positive and the other explicitly zero for a cash movement. Reject mixed settlement rows, even when their net amount ties. Record reserve changes as separate checkpoints. Withhold every summary on any invalid row or incomplete event count. Calculate reserve headroom at opening and after every event. Report the largest shortfall, its date, the first breach and the support required before that event. When order is unknown show both orders and use the adverse order for safety. Repeat for delayed receipts, weaker trading and financing fees.
+
+Event ID | clearing date and sequence | payment | receipt | spendable balance | reserve | headroom | first breach | peak support | action deadline
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.
+
+Expected rows | loaded | processed | limits and exceptions | affected result | review owner and date

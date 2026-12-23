@@ -9,7 +9,7 @@
 
 Decide whether you can pay for your next milestone, how much cash must clear, and by when. Start with your spendable bank balance, your next obligations and the minimum cash you need to keep. Use the method on your own or with an AI assistant.
 
-**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+Copy the [full prompt](prompts/website.md) into a private assistant and add your decision and available records. You can leave the version out. The assistant checks the latest published stable edition by default. If access or verification fails, it can still complete the supported work from the prompt and should explain the limits.
 
 **[Prompt](prompts/master.md)** · **[Founder resource](resources/capital-needs.html)** · [Editable decision record](templates/decision-record.md)
 
@@ -70,3 +70,9 @@ Original methodology, educational content, prompts and instructional templates u
 See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
+
+## Clearing order and reserve
+
+With 90 available and a reserve of 20, paying 105 before receiving 50 needs 35 in support. Receiving first needs zero. A single net payment of 55 conceals the first risk.
+
+Use this fictional check before relying on the editable [decision record](templates/decision-record.md). The [automated example](tests/test_decision_check.py) shows the inputs and expected result.
